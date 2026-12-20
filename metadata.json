@@ -1,0 +1,6 @@
+{
+  "name": "Fresh Tracker AI",
+  "description": "Smart AI-powered fruit and vegetable freshness detection system with live image preprocessing, classification, and SQLite prediction tracking.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
